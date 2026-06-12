@@ -1,11 +1,5 @@
 # Agrometeorological-Monitoring-System
 Source code for an IoT-based Agrometeorological Monitoring and Control System using STM32, NodeMCU ESP8266, LoRa, and Firebase.
-
-# Agrometeorological Monitoring System
-**Remote Agrometeorological Monitoring and Control System**
-
-This repository contains the source code and hardware design for a graduation thesis applying Internet of Things (IoT) technology to smart agriculture. The system collects environmental data at the farming site, transmits it wirelessly via LoRa, and synchronizes it with the cloud (Firebase). This architecture allows users to remotely monitor conditions and control agricultural actuators via a mobile application.
-
 ---
 
 ## 🌟 Key Features
